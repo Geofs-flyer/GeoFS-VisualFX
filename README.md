@@ -92,14 +92,19 @@ Higher sharpening and bloom values may have a greater visual or performance impa
 
 ## Before:
 <img width="1311" height="601" alt="Screenshot 2026-12-16 180504" src="https://github.com/user-attachments/assets/84807cd8-17c5-4446-b9ee-e5d7cd290d86" />
+
 ## After:
 <img width="1456" height="542" alt="Screenshot 2026-12-16 180445" src="https://github.com/user-attachments/assets/f2c5bed3-fe16-47fb-b499-18424d89d570" />
+
 ## Before:
 <img width="1197" height="610" alt="Screenshot 2026-12-16 180557" src="https://github.com/user-attachments/assets/b9935bed-ac82-41d2-817e-a0ab31f40419" />
+
 ## After:
 <img width="1348" height="636" alt="Screenshot 2026-12-16 180540" src="https://github.com/user-attachments/assets/aa463375-35c7-456e-a661-d237f29270d2" />
+
 ## Before:
 <img width="1365" height="817" alt="Screenshot 2026-12-16 180739" src="https://github.com/user-attachments/assets/af3401f5-9685-42a7-b1c6-addf4b8a02f6" />
+
 ## After:
 <img width="1366" height="817" alt="Screenshot 2026-12-16 180932" src="https://github.com/user-attachments/assets/233017a2-5376-4f92-aeba-a0abcd2b1580" />
 
