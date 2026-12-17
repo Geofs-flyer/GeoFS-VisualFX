@@ -110,4 +110,5 @@ Higher sharpening and bloom values may have a greater visual or performance impa
 
 ---
 Personally I don't love how this looks right now but im gonna work on it to make it better!
+
 *GeoFS VisualFX is an independent community add-on and is not an official GeoFS product.*
